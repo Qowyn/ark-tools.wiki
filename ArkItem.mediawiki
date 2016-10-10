@@ -24,11 +24,11 @@
 |-
 | quality || Byte || 0 || Quality Index of the item, starts at 0 for Primitive. Has influence on crafting and repairing cost. List of Qualities: [[ItemQuality]]
 |-
-| itemStatsValue_<index> || Short || 0 || RandomizedQuality of the stat. Note that ark-tools reads this as a signed value, which makes -1 the highest value. This is RQ in https://ark.gamepedia.com/Item_Quality#Item_Stat_Value
+| itemStatsValue_'''index''' || Short || 0 || RandomizedQuality of the stat. Note that ark-tools reads this as a signed value, which makes -1 the highest value. This is RQ in https://ark.gamepedia.com/Item_Quality#Item_Stat_Value
 
 The range and meaning of index can be found in the devkit or here: [[ItemStatDefinitions]]
 |-
-| eggLevelup_<index> || Byte || 0 || Attributes of a fertilized egg. List of Attributes can be found in the devkit or here: [[Attributes]]
+| eggLevelup_'''index''' || Byte || 0 || Attributes of a fertilized egg. List of Attributes can be found in the devkit or here: [[Attributes]]
 |-
 | uploadOffset || Integer || 0 || Seconds added to the upload timestamp. Positive values cause items to stay longer in the cluster before being deleted. ARK does not care about recieving items from the future and will happily lengthen the "Cluster-Timer".
 |}
