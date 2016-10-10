@@ -1,0 +1,20 @@
+{|
+|-
+! Index !! Stat
+|-
+| 0 || Effectiveness
+|-
+| 1 || Armor
+|-
+| 2 || Max Durability
+|-
+| 3 || Weapon Damage
+|-
+| 4 || Weapon Clip Ammo
+|-
+| 5 || Hypothermic Insulation
+|-
+| 6 || Weight
+|-
+| 7 || Hyperthermic Insulation
+|}
