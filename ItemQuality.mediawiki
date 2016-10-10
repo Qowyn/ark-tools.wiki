@@ -1,0 +1,16 @@
+{|
+|-
+! Index !! Quality
+|-
+| 0 || Primitive
+|-
+| 1 || Ramshackle
+|-
+| 2 || Apprentice
+|-
+| 3 || Journeyman
+|-
+| 4 || Mastercraft
+|-
+| 5 || Ascendant
+|}
