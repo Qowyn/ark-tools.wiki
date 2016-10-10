@@ -19,6 +19,8 @@ Example:
 }
 </pre>
 
+This file will add a Stone Pick with the name "Ultimate Stone Pick" to the Cluster Inventory of a player. The pick will have full durability and the highest possible stats, while still using the normal resource amount to repair. It will be available to download for 30 days + the Setting of TributeItemExpirationSeconds (default 1 day).
+
 {|
 |-
 ! Field !! Datatype !! Available for !! Description
