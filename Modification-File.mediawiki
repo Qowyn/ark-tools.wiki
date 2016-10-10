@@ -1,0 +1,33 @@
+Modification files contain a JSON document describing actions that should be performed to manipulate ARK related files.
+
+Example:
+
+<pre>
+{
+	"addItems": [
+		{
+			"className": "PrimalItem_WeaponStonePick_C",
+			"blueprintGeneratedClass": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponStonePick.PrimalItem_WeaponStonePick_C",
+			"customName": "Ultimate Stone Pick",
+			"customDescription": "Be careful where you point this at...",
+			"durability": 100000.0,
+			"itemStatsValue_2": -1,
+			"itemStatsValue_3": -1,
+			"uploadOffset": 2592000
+		}
+	]
+}
+</pre>
+
+{|
+|-
+! Field !! Datatype !! Available for !! Description
+|-
+| remapDinoClassNames || Object ("fromClass": "toClass") || Cluster, LocalProfile || Changes the class of uploaded dinos, can be used to "unmod" dinos
+|-
+| remapItemArchetypes || Object ("fromClass": "toClass") || Cluster, LocalProfile || Changes the class of uploaded items, can be used to "unmod" items
+|-
+| removeItems || Array of Classnames || Cluster, LocalProfile || Deletes all items of the specified class
+|-
+| addItems || Array of [[ArkItem]] || Cluster, LocalProfile || Creates new items and adds them to the inventory
+|}
