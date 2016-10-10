@@ -1,0 +1,28 @@
+{|
+|-
+! Index !! Stat
+|-
+| 0 | Health
+|-
+| 1 | Stamina
+|-
+| 2 | Torpor
+|-
+| 3 | Oxygen
+|-
+| 4 | Food
+|-
+| 5 | Water
+|-
+| 6 | Temperature
+|-
+| 7 | Weight
+|-
+| 8 | Melee
+|-
+| 9 | Speed
+|-
+| 10 | Fortitude
+|-
+| 11 | CraftingSpeed
+|}
