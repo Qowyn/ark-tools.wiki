@@ -29,7 +29,7 @@ This file will add a Stone Pick with the name "Ultimate Stone Pick" to the Clust
 |-
 | remapItemArchetypes || Object ("fromClass": "toClass") || Cluster, LocalProfile || Changes the class of uploaded items, can be used to "unmod" items
 |-
-| removeItems || Array of Classnames or [[DeleteOperation]] || Cluster, LocalProfile || Deletes all objects of the specified class
+| delete || Array of Classnames or [[DeleteOperation]] || Cluster, LocalProfile || Deletes all objects of the specified class
 |-
 | addItems || Array of [[ArkItem]] || Cluster, LocalProfile || Creates new items and adds them to the inventory
 |}
