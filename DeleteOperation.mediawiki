@@ -1,0 +1,38 @@
+JSON Object used for advanced usecases
+
+<pre>
+{
+	"minX": 0,
+	"minY": 0,
+	"minZ": 0,
+	"maxX": 1000000,
+	"maxY": 1000000,
+	"maxZ": 1000000,
+	"team": 2000000000,
+	"maxDeleteCount": 2000,
+	"classes": ["PrimalItemConsumable_Egg_Wyvern_Fertilized_Poison_C"]
+}
+</pre>
+
+{|
+|-
+! Field !! Default Value !! Description
+|-
+| minX || -Infinity ||rowspan="6"| Object (or its Container) needs to be within the boundaries to be affected
+|-
+| minY || -Infinity
+|-
+| minZ || -Infinity
+|-
+| maxX || +Infinity
+|-
+| maxY || +Infinity
+|-
+| maxZ || +Infinity
+|-
+| team || -1 || Required targetingTeam, ignored if -1
+|-
+| maxDeleteCount || -1 || Do not delete more then maxDeleteCount objects, ignored if -1
+|-
+| classes || [] || Delete an object if it matches any of these classes
+|}
